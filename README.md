@@ -1,1 +1,1 @@
-Coming Soon，related code will updated before 18th ，Dec, 2026
+Coming soon — the code will be updated by December 18, 2026.
